@@ -24,7 +24,9 @@ Facts you tell the tutor about yourself are kept only if you agree, and only on 
 <li>OpenAI — the tutor's text answers and corrections;</li>
 <li>Speechace — pronunciation scoring of your voice, when it is turned on.</li>
 </ul>
-<p>Each service processes the data under its own terms. The server keeps only technical records (a hashed device token and usage counters), not your texts or voice.</p>
+<p>Each service processes the data under its own terms. The server does not store your voice or what you say. It keeps technical records: a hashed device token, usage counters of the device,
+a request log with a shortened IP address (up to 30 days) and phrases of the tutor already turned into speech, without a link to you.
+If you report a reply of the tutor, that reply, the reason and your comment are kept for up to 180 days so that the developer can review them. Database backups are deleted after 7 days.</p>
 <h3>Google account (optional)</h3>
 <p>You may link a Google account to keep a copy of your progress. The app asks only for the <code>drive.appdata</code> permission: it can read and write its own hidden folder in your Google Drive and cannot see any of your other files.
 The copy contains your test and level, lessons and experience, vocabulary with review dates and lesson history. It contains no voice recordings.
@@ -38,7 +40,7 @@ This data is used only to save and restore your progress. It is not sold, not us
 <h3>What we do not do</h3>
 <p>No advertising, no third-party analytics, no selling of data.</p>
 <h3>Deleting your data</h3>
-<p>Settings → “Delete all my data” erases everything on the phone and revokes the device's access to the server. Uninstalling the app also removes the data on the phone.</p>
+<p>Settings → “Delete all my data” erases everything on the phone and revokes the device's access to the server and deletes your reports there. Uninstalling the app also removes the data on the phone.</p>
 <h3>Children</h3>
 <p>DisMoi is not directed at children under 13.</p>
 <h3>Changes</h3>
@@ -57,7 +59,9 @@ Ce que vous racontez au tuteur sur vous n'est gardé qu'avec votre accord, et se
 <li>OpenAI — réponses écrites et corrections du tuteur ;</li>
 <li>Speechace — évaluation de la prononciation, quand elle est activée.</li>
 </ul>
-<p>Chaque service traite les données selon ses propres conditions. Le serveur ne garde que des données techniques (un jeton d'appareil haché et des compteurs d'usage), jamais vos textes ni votre voix.</p>
+<p>Chaque service traite les données selon ses propres conditions. Le serveur ne conserve ni votre voix ni ce que vous dites. Il garde des données techniques : un jeton d'appareil haché, des compteurs d'usage de l'appareil,
+un journal des requêtes avec une adresse IP raccourcie (30 jours au plus) et des phrases du tuteur déjà prononcées, sans lien avec vous.
+Si vous signalez une réponse du tuteur, cette réponse, la raison et votre commentaire sont gardés 180 jours au plus pour que le développeur puisse les examiner. Les sauvegardes de la base sont supprimées après 7 jours.</p>
 <h3>Compte Google (facultatif)</h3>
 <p>Vous pouvez lier un compte Google pour garder une copie de votre progression. L'application ne demande que l'autorisation <code>drive.appdata</code> : elle lit et écrit son propre dossier caché dans votre Google Drive et ne voit aucun autre de vos fichiers.
 La copie contient le test et le niveau, les leçons et l'expérience, le vocabulaire avec les dates de révision et l'historique des leçons, sans aucun enregistrement de voix.
@@ -71,7 +75,7 @@ Ces données servent uniquement à enregistrer et restaurer votre progression ; 
 <h3>Ce que nous ne faisons pas</h3>
 <p>Pas de publicité, pas d'analyse par des tiers, pas de vente de données.</p>
 <h3>Supprimer vos données</h3>
-<p>Réglages → « Supprimer toutes mes données » efface tout sur le téléphone et retire l'accès de l'appareil au serveur. Désinstaller l'application efface aussi les données du téléphone.</p>
+<p>Réglages → « Supprimer toutes mes données » efface tout sur le téléphone et retire l'accès de l'appareil au serveur, où vos signalements sont supprimés. Désinstaller l'application efface aussi les données du téléphone.</p>
 <h3>Enfants</h3>
 <p>DisMoi ne s'adresse pas aux enfants de moins de 13 ans.</p>
 <h3>Modifications</h3>
@@ -90,7 +94,9 @@ Ces données servent uniquement à enregistrer et restaurer votre progression ; 
 <li>OpenAI — текстовые ответы и исправления учителя;</li>
 <li>Speechace — оценка произношения, когда она включена.</li>
 </ul>
-<p>Каждый сервис обрабатывает данные по своим условиям. На сервере остаются только технические данные (хэш токена устройства и счётчики использования), но не ваши тексты и не голос.</p>
+<p>Каждый сервис обрабатывает данные по своим условиям. Ваш голос и ваши слова сервер не хранит. На нём остаются технические данные: хэш токена устройства, счётчики использования этого устройства,
+журнал запросов с укороченным IP-адресом (до 30 дней) и уже озвученные фразы учителя без связи с вами.
+Если вы пожаловались на ответ учителя, этот ответ, причина и ваш комментарий хранятся до 180 дней, чтобы разработчик мог их разобрать. Резервные копии базы удаляются через 7 дней.</p>
 <h3>Аккаунт Google (по желанию)</h3>
 <p>Можно привязать аккаунт Google, чтобы хранить копию прогресса. Приложение просит только разрешение <code>drive.appdata</code>: оно читает и пишет свою скрытую папку на вашем Google Диске и не видит других ваших файлов.
 В копии — тест и уровень, уроки и опыт, словарь с датами повторения и история уроков. Записей голоса в ней нет.
@@ -104,7 +110,7 @@ Ces données servent uniquement à enregistrer et restaurer votre progression ; 
 <h3>Чего мы не делаем</h3>
 <p>Нет рекламы, нет сторонней аналитики, данные не продаются.</p>
 <h3>Удаление данных</h3>
-<p>«Настройки» → «Удалить все мои данные» стирает всё на телефоне и отзывает доступ устройства к серверу. Удаление приложения тоже стирает данные на телефоне.</p>
+<p>«Настройки» → «Удалить все мои данные» стирает всё на телефоне и отзывает доступ устройства к серверу и удаляет там ваши жалобы. Удаление приложения тоже стирает данные на телефоне.</p>
 <h3>Дети</h3>
 <p>DisMoi не предназначен для детей младше 13 лет.</p>
 <h3>Изменения</h3>
@@ -123,7 +129,9 @@ Ces données servent uniquement à enregistrer et restaurer votre progression ; 
 <li>OpenAI — текстові відповіді та виправлення вчителя;</li>
 <li>Speechace — оцінювання вимови, коли його ввімкнено.</li>
 </ul>
-<p>Кожен сервіс опрацьовує дані за власними умовами. На сервері лишаються тільки технічні дані (хеш токена пристрою та лічильники використання), а не ваші тексти чи голос.</p>
+<p>Кожен сервіс опрацьовує дані за власними умовами. Ваш голос і ваші слова сервер не зберігає. На ньому лишаються технічні дані: хеш токена пристрою, лічильники використання цього пристрою,
+журнал запитів з укороченою IP-адресою (до 30 днів) та вже озвучені фрази вчителя без зв'язку з вами.
+Якщо ви поскаржилися на відповідь учителя, ця відповідь, причина й ваш коментар зберігаються до 180 днів, щоб розробник міг їх розглянути. Резервні копії бази видаляються через 7 днів.</p>
 <h3>Обліковий запис Google (за бажанням)</h3>
 <p>Можна прив'язати обліковий запис Google, щоб зберігати копію поступу. Застосунок просить лише дозвіл <code>drive.appdata</code>: він читає й записує власну приховану теку на вашому Google Диску і не бачить інших ваших файлів.
 У копії — тест і рівень, уроки та досвід, словник із датами повторення та історія уроків. Записів голосу в ній немає.
@@ -137,7 +145,7 @@ Ces données servent uniquement à enregistrer et restaurer votre progression ; 
 <h3>Чого ми не робимо</h3>
 <p>Жодної реклами, жодної сторонньої аналітики, дані не продаються.</p>
 <h3>Видалення даних</h3>
-<p>«Налаштування» → «Видалити всі мої дані» стирає все на телефоні й відкликає доступ пристрою до сервера. Видалення застосунку теж стирає дані на телефоні.</p>
+<p>«Налаштування» → «Видалити всі мої дані» стирає все на телефоні й відкликає доступ пристрою до сервера й видаляє там ваші скарги. Видалення застосунку теж стирає дані на телефоні.</p>
 <h3>Діти</h3>
 <p>DisMoi не призначений для дітей, молодших за 13 років.</p>
 <h3>Зміни</h3>
